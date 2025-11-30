@@ -1,0 +1,10 @@
+[package]
+name = "canterbury"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = "0.17"
+bevy_egui = "0.38"
+bevy_panorbit_camera = "0.33"
+noise = "0.9"
